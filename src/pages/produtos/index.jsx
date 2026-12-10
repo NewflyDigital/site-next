@@ -90,7 +90,7 @@ export default function ProdutosPage() {
         <section className="relative overflow-hidden bg-industrial px-5 pb-20 pt-32 text-surface-contrast lg:px-10 lg:pb-28 lg:pt-44">
           <div className="absolute inset-0">
             <img
-              src="/static/images/next-hero.jpg"
+              src="/static/images/banner-produtos.jpg"
               alt=""
               className="h-full w-full object-cover opacity-30"
             />
