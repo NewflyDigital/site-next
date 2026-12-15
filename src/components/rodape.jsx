@@ -148,6 +148,15 @@ export default function Rodape() {
               Trabalhe Conosco
               <span aria-hidden="true">↗</span>
             </Link>
+            <a
+              href="https://next-implementos.factorialhr.com.br/complaints"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 flex items-center gap-2 text-sm opacity-65 transition-colors hover:text-primary"
+            >
+              Canal de Denúncia
+              <span aria-hidden="true">↗</span>
+            </a>
           </div>
         </div>
 

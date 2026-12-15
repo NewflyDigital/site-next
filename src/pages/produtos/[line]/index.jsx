@@ -198,6 +198,11 @@ export async function getServerSideProps({ params }) {
       )
       .sort((a, b) => (Number(a.ordem) || 0) - (Number(b.ordem) || 0));
 
+    // Mesma regra do menu: produto em destaque da linha, ou o primeiro com imagem
+    const produtoDestaque =
+      items.find((product) => product.featured && product.image) ??
+      items.find((product) => product.image);
+
     const info = {
       label: linha.nome || line,
       headline:
@@ -205,7 +210,11 @@ export async function getServerSideProps({ params }) {
       description:
         linha.description ||
         "Soluções NEXT desenvolvidas para diferentes operações e segmentos.",
-      image: linha.image || "/static/images/next-hero.jpg",
+      image:
+        produtoDestaque?.image ||
+        linha.image ||
+        linha.imagem ||
+        "/static/images/next-hero.jpg",
     };
 
     console.log("Linha selecionada:", linha);
