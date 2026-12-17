@@ -245,10 +245,10 @@ export default function Home() {
         {/* HERO / CARROSSEL DE BANNERS */}
         <section
           id="banner"
-          className="relative flex min-h-[94svh] items-end overflow-hidden bg-industrial px-5 pb-20 pt-40 text-surface-contrast lg:px-10 lg:pb-24"
+          className="relative flex min-h-[120svh] items-end overflow-hidden bg-industrial px-5 pb-20 pt-40 text-surface-contrast lg:px-10 lg:pb-24"
         >
           {/* Imagem do banner */}
-          <div className="absolute inset-0">
+          <div className="absolute inset-0 bg-industrial">
             {slidesBanner.map((banner, index) => (
               <img
                 key={banner.id}
@@ -259,7 +259,7 @@ export default function Home() {
                 width="1920"
                 height="1080"
                 fetchPriority={index === 0 ? "high" : "auto"}
-                className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ${
+                className={`absolute inset-0 h-full w-full object-contain object-center transition-opacity duration-1000 ${
                   index === bannerAtual
                     ? "opacity-100"
                     : "pointer-events-none opacity-0"

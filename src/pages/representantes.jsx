@@ -432,7 +432,8 @@ export default function Representantes() {
               rgba(13, 17, 22, 0.94),
               rgba(13, 17, 22, 0.58)
             ),
-            url("/static/images/next-hero.jpg") center 55% / cover no-repeat;
+            url("/static/images/banner-representantes.png") center 55% / cover
+              no-repeat;
         }
 
         .rep-hero-overlay {
